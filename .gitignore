@@ -1,0 +1,69 @@
+# ---- 本机 / 工具数据（不上传）----
+.dsh-meow/
+.dsh/
+*.db
+*.db-shm
+*.db-wal
+
+# ---- 操作系统 / 编辑器 ----
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*~
+.vs/
+.vscode/
+.idea/
+*.code-workspace
+*.suo
+*.user
+
+# ---- 依赖 / 构建产物 ----
+node_modules/
+.pnpm-store/
+dist/
+build/
+out/
+.next/
+.nuxt/
+coverage/
+*.tsbuildinfo
+target/
+bin/
+obj/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ---- 日志 / 临时文件 ----
+*.log
+logs/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+.cache/
+tmp/
+
+# ---- 密钥 / 本地配置（不要提交）----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+secrets.*
